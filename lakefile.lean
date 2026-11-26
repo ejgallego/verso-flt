@@ -8,6 +8,7 @@ require mathlib from git "https://github.com/leanprover-community/mathlib4.git" 
 package FLTBlueprint where
   precompileModules := false
   leanOptions := #[
+    ⟨`weak.verso.blueprint.project, "FLTBlueprint"⟩,
     ⟨`experimental.module, true⟩,
     ⟨`pp.unicode.fun, true⟩,
     ⟨`autoImplicit, false⟩,
